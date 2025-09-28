@@ -1,0 +1,32 @@
+export const BEATS = [
+  {
+    id: "void-angel",
+    title: "VOID ANGEL",
+    bpm: 146,
+    key: "Dm",
+    tags: ["opium","rage","dark"],
+    prices: { mp3: 29, wav: 59, stems: 99 },
+    url: "/beats/void-angel.mp3",
+    cover: "/covers/void-angel.jpg",
+  },
+  {
+    id: "neon-blood",
+    title: "NEON BLOOD",
+    bpm: 150,
+    key: "Em",
+    tags: ["pluggnb","ethereal"],
+    prices: { mp3: 29, wav: 59, stems: 99 },
+    url: "/beats/neon-blood.mp3",
+    cover: "/covers/neon-blood.jpg",
+  },
+  {
+    id: "glasgow",
+    title: "GLASGOW",
+    bpm: 138,
+    key: "Fm",
+    tags: ["opium","industrial"],
+    prices: { mp3: 29, wav: 59, stems: 99 },
+    url: "/beats/glasgow.mp3",
+    cover: "/covers/glasgow.jpg",
+  },
+]
